@@ -1,0 +1,20 @@
+{
+  "name": "adix",
+  "package": "adix",
+  "version": "1.0.0",
+  "title": "مكتبة adix للغة APL",
+  "description": "مكتبة adix للغة APL. كلمات عربية للغة APL تلف حزمة adix.",
+  "entry": "adix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adix"
+}
